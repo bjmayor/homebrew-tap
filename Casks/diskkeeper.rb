@@ -13,7 +13,7 @@ cask "diskkeeper" do
     strategy :github_latest
   end
 
-  depends_on macos: ">= :sequoia"
+  depends_on macos: :sequoia
 
   app "DiskKeeper.app"
 
