@@ -3,6 +3,7 @@
 Homebrew 安装源。
 
 ```sh
+# Homebrew 7 及以上要先信任：brew trust --cask bjmayor/tap/<名字>
 brew install --cask bjmayor/tap/novel-reader   # 小说阅读器（https://apps.dailygearpicks.com/novelreader/）
 brew install --cask bjmayor/tap/mojipad        # Mojipad 文本编辑器（https://github.com/bjmayor/mojipad）
 ```
