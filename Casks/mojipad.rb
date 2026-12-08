@@ -12,7 +12,7 @@ cask "mojipad" do
     strategy :github_latest
   end
 
-  depends_on macos: :big_sur
+  depends_on :macos
 
   app "Mojipad.app"
   binary "#{appdir}/Mojipad.app/Contents/Resources/mojipad"
