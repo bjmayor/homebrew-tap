@@ -1,6 +1,6 @@
 cask "mojipad" do
-  version "0.5.0"
-  sha256 "2c1c868e4b1b825cbaecf76b3f9750eefd044b142caef605a0ef29639ef109a0"
+  version "0.6.0"
+  sha256 "b05ff31164e6299448f9cf65dc912ad99053b2279b57db6b8634573ff1b6b250"
 
   url "https://github.com/bjmayor/mojipad/releases/download/v#{version}/Mojipad-#{version}-macos-universal.dmg"
   name "Mojipad"
