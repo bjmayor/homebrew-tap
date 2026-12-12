@@ -1,6 +1,6 @@
 cask "diskkeeper" do
-  version "0.1.3"
-  sha256 "98eb0a8a8289413aa30711c27ab5de1a7347f47dc0474c70b45b59a7da7ceba0"
+  version "0.1.4"
+  sha256 "cc3a140b9e4781286a71faa5508e0a1aee688e1e96fff2385f41aca81c82c42a"
 
   url "https://github.com/bjmayor/diskkeeper/releases/download/v#{version}/DiskKeeper-#{version}-macos-universal.dmg"
   name "DiskKeeper"
